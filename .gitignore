@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+*_ocr.pdf
+*.txt
+ocr_report.md
+output/
+outputs/
+tmp/
+

@@ -1,0 +1,4 @@
+interface:
+  display_name: "OCR PDF to Text"
+  short_description: "Convert scanned PDFs to searchable PDFs and TXT"
+  default_prompt: "Convert scanned or image-like PDFs with OCR, export TXT files, and report OCR quality issues."
